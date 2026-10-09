@@ -28,7 +28,7 @@
 | 🧬 [**Biomedical Research Agent**](https://github.com/dacfortuny/langchain_biomedical_agent) | Agentic biomedical research assistant that searches PubMed and synthesizes structured, evidence-grounded answers using LangGraph, LangChain and Claude. |
 | 🎙️ [**AutoPodcast**](https://github.com/dacfortuny/autopodcast) | Automated pipeline that publishes NotebookLM audio overviews as a private podcast via Dropbox webhooks and RSS. |
 | 🏴‍☠️ [**MonkeyGPT**](https://github.com/dacfortuny/monkeygpt) | Agentic AI game inspired by the pirate duels in Monkey Island, powered by Mistral. |
-| 📖 [**AIventura**](https://github.com/dacfortuny/aiventura) | AI-powered choose-your-own-adventure story generator built with Mistral and LangChain. |
+| 📖 [**AIventura**](https://github.com/dacfortuny/aiventura) | AI-powered choose-your-own-adventure story generator built with Claude and LangChain. |
 | 📚 [**Manga Watcher**](https://github.com/dacfortuny/manga-watcher) | Python watcher that tracks manga releases and sends email notifications when new volumes become available. |
 | 🚲 [**Bicing**](https://github.com/dacfortuny/bicing) | Prototype for collecting Barcelona Bicing API data and building a historical station-level dataset. |
 
